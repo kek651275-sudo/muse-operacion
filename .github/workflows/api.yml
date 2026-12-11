@@ -1,0 +1,22 @@
+name: API
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  probar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Probar endpoints
+        run: |
+          node server.js &
+          sleep 2
+          curl -sf http://localhost:3000/
+          curl -sf http://localhost:3000/api/prospectos
+          curl -sf http://localhost:3000/api/olas
+          curl -sf http://localhost:3000/api/resultados
