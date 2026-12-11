@@ -1,0 +1,1 @@
+{"description":"API de la operación de automatizaciones y agentes para negocios (WhatsApp).","engines":{"node":">=18"},"main":"server.js","name":"muse-operacion","private":true,"scripts":{"start":"node server.js"},"version":"0.1.0"}
